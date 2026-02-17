@@ -19,7 +19,7 @@ function Contact() {
             href="mailto:aleena@gmail.com"
             className="text-2xl md:text-3xl font-bold text-slate-900 hover:text-emerald-600 transition-colors flex justify-center items-center gap-2"
           >
-            aleena@gmail.com
+            aleenabadar430@gmail.com
             <span className="text-xl">↗</span>
           </a>
         </div>
